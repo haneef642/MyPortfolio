@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Haneef – Portfolio</title>
+<meta name="claude:search" content="Portfolio website of Muhammad Haneef, a computer science student working in backend development and AI. It lists his experience, projects, skills, education and contact links in a clean single page.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6f8;--ink:#14232e;--soft:#4c6170;--line:#c9d5dd;--accent:#0b6e75;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1b24;--ink:#e6eef3;--soft:#9db2c0;--line:#2a3f4e;--accent:#5cc8c4;--on:#0f1b24}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1b24;--ink:#e6eef3;--soft:#9db2c0;--line:#2a3f4e;--accent:#5cc8c4;--on:#0f1b24}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.075rem/1.6 "Source Sans 3",system-ui,sans-serif}
+main{max-width:60rem;margin:auto;padding:1.5rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(3rem,11vw,6.5rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.7rem;font-weight:800}
+h3{font-size:1.2rem;font-weight:500;margin-bottom:.35rem}
+p{margin:0;max-width:65ch}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{padding:4rem 0 3rem}
+header p{font-size:1.3rem;margin-top:1.25rem;color:var(--soft);max-width:40ch}
+nav{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+nav a{padding:.6rem 1.1rem;border:2px solid var(--accent);border-radius:2rem;text-decoration:none;font-weight:600}
+nav a:first-child{background:var(--accent);color:var(--on)}
+section{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem;border-top:2px solid var(--line);padding:2.5rem 0}
+article+article{margin-top:1.75rem}
+.tag{color:var(--soft);margin-top:.25rem}
+dl{margin:0}dt{font-weight:600}dd{margin:0 0 1rem;color:var(--soft)}
+@media (max-width:640px){section{grid-template-columns:1fr}header{padding-top:2rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Muhammad<br>Haneef</h1>
+<p>Computer science student in Karachi, building backends with Node.js and Python, and AI apps with LangChain and Streamlit.</p>
+<nav aria-label="Contact">
+<a href="mailto:haneefahmed642@gmail.com">Email me</a>
+<a href="https://github.com/haneef642" target="_blank" rel="noopener">GitHub</a>
+<a href="https://linkedin.com/in/muhammad-haneef-6877a7334" target="_blank" rel="noopener">LinkedIn</a>
+</nav>
+</header>
+<section>
+<h2>About</h2>
+<p>I’m a third-year student with a foundation in REST APIs, database design, object-oriented programming and data structures. I care about clean, structured code and scalable backends, and I’m exploring generative AI through hands-on projects and internships.</p>
+</section>
+<section>
+<h2>Projects</h2>
+<div>
+<article><h3>AI application with LangChain and Streamlit</h3><p>An interactive app using LangChain to orchestrate the language model and Streamlit for the interface, with prompt engineering and chain-based workflows.</p><p class="tag">Python, LangChain, Streamlit</p></article>
+<article><h3>Kaggle multiclass classification</h3><p>A Random Forest classifier that scored about 0.96 on the competition leaderboard, written up in a competition report.</p><p class="tag">Python, machine learning</p></article>
+<article><h3>11×11 Hex board game</h3><p>A turn-based game with interactive play, core game logic and state management.</p><p class="tag">Python</p></article>
+<article><h3>Library management system</h3><p>A file-based system to add, search and delete book records, with data kept between runs.</p><p class="tag">C++</p></article>
+<article><h3>Music playlist manager</h3><p>Adds, removes and organizes songs using data structures.</p><p class="tag">C++</p></article>
+</div>
+</section>
+<section>
+<h2>Experience</h2>
+<div>
+<article><h3>Machine Learning Intern, FlyRank</h3><p>Developed machine learning models and AI solutions with Python, LangChain and Streamlit. Handled data preprocessing and model optimization, and worked with a team to deploy solutions.</p></article>
+</div>
+</section>
+<section>
+<h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>C, C++, Python, SQL</dd>
+<dt>Backend</dt><dd>Node.js, REST APIs, database design</dd>
+<dt>AI and automation</dt><dd>Generative AI, LangChain, Streamlit</dd>
+<dt>Foundations</dt><dd>OOP, data structures, problem solving, Git, code review</dd>
+</dl>
+</section>
+<section>
+<h2>Education</h2>
+<div><h3>BS Computer Science</h3><p>FAST National University of Computer and Emerging Sciences, 2024–2028</p></div>
+</section>
+</main>
+</body>
+</html>
